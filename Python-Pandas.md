@@ -37,4 +37,13 @@ Grouping the data
 
 ```
 
+  Flatten  z
+
+
+```python
+     [item for sublist in z for item in sublist]
+
+
+```
+
 
