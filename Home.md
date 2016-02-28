@@ -1,1 +1,0 @@
-[Blog](http://mchirico.com/)
